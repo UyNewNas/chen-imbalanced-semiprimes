@@ -2,6 +2,12 @@
 
 Slava Chan · Frozen manuscript edition: 6 November 2026
 
+**哥德巴赫猜想的 (1+1.75) 定理**
+
+Slava Chan 的预印本 *Theorem (1+1.75) on the Goldbach Conjecture* 给出了 1+1.75 命题的一份证明稿。命题断言，每个充分大的偶数 $N$ 都可以写成 $N=p+rq$，其中 $p,q$ 是素数，$r$ 为 1 或素数，且 $r\le q^{3/4}$。
+
+2026 年 11 月 6 日冻结版见 [aiXiv 摘要与全文（aixiv.online，2611.00586）](https://aixiv.online/abs/2611.00586)。另见 [aixiv.science 同题条目（aixiv.261111.000001）](https://aixiv.science/abs/aixiv.261111.000001)。
+
 The current edition is **Theorem (1+1.75) on the Goldbach Conjecture**, with an English manuscript of **68 pages** and a Chinese manuscript of **57 pages**.
 
 - [English manuscript](<paper/release-20261106/Theorem (1+1.75) on the Goldbach Conjecture - EN - 20261106.pdf>)
