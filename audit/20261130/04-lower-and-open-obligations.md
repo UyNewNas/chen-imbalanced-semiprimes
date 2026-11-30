@@ -1,4 +1,4 @@
-# Chen 下界与待办审查登记（第 1–6 轮）
+# Chen 下界与待办审查登记（第 1–7 轮）
 
 基准：[argument.tex](../../paper/release-20261106/en/argument.tex) 410–1009 行及 [sieve-appendix.tex](../../paper/release-20261106/en/sieve-appendix.tex) Appendix G，[numerical-appendix.tex](../../paper/release-20261106/en/numerical-appendix.tex) Appendix I。此前数轮主要审查解析分布及上界；此处保留第一轮已验收的组合步骤和未解决下界义务。
 
@@ -18,7 +18,7 @@ sv:twenty-one-weight / sv:band-counts：二十一项双筛权重，四个 band �
 | ID | 级别 | 当前状态 | 定位 | 下一步 |
 |---|---|---|---|---|
 | M-001 | S2 | PATCH | analytic-appendix: ana:clean-set, ana:principal-variance | 01 中零频误差补证明；形式化补齐全权重和误差合并 |
-| M-002 | S1 / 待验 | OPEN | numerical-appendix: num:action-map | 106 个 action 的真实参数、target interval、先前代反馈与 ceiling，若 s_alpha>3 则不能直接用 A_+=1 传递到所有更小 s |
+| M-002 | S1 / 特定疑点已排除 | PASS-LOCAL | numerical-appendix: num:action-map | 第7轮真实106项均 s_alpha≤3，targets与36双步门槛通过；其余反馈来源和 ceiling 归 L-010 |
 | M-003 | S1 / 待验 | OPEN | argument: current-crop-integral, current-extra-fibre；numerical: affine-majorant-slope | 对全部配对矩形证明同一父 majorant 的局部密度、排除 refined parents；整盒总量 ≥ 不自动给子域支配 |
 | M-004 | S2 | PATCH | coefficient-appendix: 三槽 W 备用分解 | 02 的首次失败容量恢复不变量；核实完整初始化与局部余量 |
 | M-005 | S2 | PATCH + OPEN | numerical-appendix: upper density | 03 中 I1,I3 公式重建及 I1/尾项实算；I3c 对应真实策略仍待验 |
@@ -26,12 +26,14 @@ sv:twenty-one-weight / sv:band-counts：二十一项双筛权重，四个 band �
 | C-007 | S1 | OPEN | coefficient-appendix: coef:prime-product-insertion | 用实际全策略/marked states 证明许可证覆盖，不能以抽象自由参数定理代替 |
 | U-008 | S1 | OPEN | numerical-appendix: G1,G2,G3,I3c | 1106 完整证书的全盒/全 key / floor 重算及同一树绑定 |
 | U-009 | S1 | OPEN | G4,G7–G22，Full87 | 632104 cubes、87 域、父策略、同域增量、不重计及严格 margins |
-| L-010 | S1 | OPEN | sv:finite-seed, num:table-seed, num:action-map | seed 解析基底和反馈、106 actions、248/312/430 generation 完整实际重建 |
+| L-010 | S1 | PARTIAL REPLAY-PASS | sv:finite-seed, num:table-seed, num:action-map | 第7轮248/312代下界与430代全部400值通过；仍需 seed/106 action 的积分与解析合法性 |
 | L-011 | S1 | OPEN | num:pair-lower-integrals, num:lower-sum | 十一项各实际普通或 switched 上下界、C3/C4/C5、restore slabs、成本斜率、表变化 |
-| L-012 | S1 | OPEN | paired rectangles 17572 | 逐格数值、positive fibre、loss proxy、parent restriction 与误差预算 |
-| N-013 | S1 | OPEN | Appendix I verification-scope | 冻结版 SHA256SUMS、证书与算法源逐项核验，区分 retained inputs 与实际重算 |
+| L-012 | S1 | PARTIAL REPLAY-PASS | paired rectangles 17572 | 第7轮官方逐格几何、质量区间、loss proxy及预算通过；parent restriction / actual switched majorant 仍待验 |
+| N-013 | S1 | PARTIAL REPLAY-PASS | Appendix I verification-scope | 第7轮47个 finite-data 成员及2个入口通过；整包SHA256、其余5个入口与积分原始见证仍待验 |
 
 M-003 的具体注意：若 T_B 是**同一个非负切换核** k_B 的整盒精确质量，A_B≥K0 T_B 且 slope≤A_B/K0，则 A'_B≥K T_B；当 T_B>0 时 A'_B/T_B*k_B 是点态支配 K*k_B 的分配，且积分恰为 A'_B。只有证明实际旧账本确实使用此单元同核分配、没有非对应几何、并合法限制到删除后的补集，才能扣去所证明的 deleted mass。不能简单拿任意整盒上界减掉另一种局部估计。零质量单列。冻结稿称已做该分配；本轮未取得实际每格证书，因此保持 OPEN。
+
+第7轮新增实跑及真实证书对应：[05-actual-certificate-round7.md](05-actual-certificate-round7.md)。此前“待获取数据”的说明是历史阶段；现在 finite-data 已取得并核对，但完整原始 ZIP 与大型见证还未全面验收。
 
 ## 形式化卡点查表（按证明供应者，不按代码行数）
 
