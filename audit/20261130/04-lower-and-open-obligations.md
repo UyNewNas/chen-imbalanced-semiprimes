@@ -1,4 +1,4 @@
-# Chen 下界与待办审查登记（第 1–7 轮）
+# Chen 下界与待办审查登记（第 1–8 轮）
 
 基准：[argument.tex](../../paper/release-20261106/en/argument.tex) 410–1009 行及 [sieve-appendix.tex](../../paper/release-20261106/en/sieve-appendix.tex) Appendix G，[numerical-appendix.tex](../../paper/release-20261106/en/numerical-appendix.tex) Appendix I。此前数轮主要审查解析分布及上界；此处保留第一轮已验收的组合步骤和未解决下界义务。
 
@@ -19,7 +19,7 @@ sv:twenty-one-weight / sv:band-counts：二十一项双筛权重，四个 band �
 |---|---|---|---|---|
 | M-001 | S2 | PATCH | analytic-appendix: ana:clean-set, ana:principal-variance | 01 中零频误差补证明；形式化补齐全权重和误差合并 |
 | M-002 | S1 / 特定疑点已排除 | PASS-LOCAL | numerical-appendix: num:action-map | 第7轮真实106项均 s_alpha≤3，targets与36双步门槛通过；其余反馈来源和 ceiling 归 L-010 |
-| M-003 | S1 / 待验 | OPEN | argument: current-crop-integral, current-extra-fibre；numerical: affine-majorant-slope | 对全部配对矩形证明同一父 majorant 的局部密度、排除 refined parents；整盒总量 ≥ 不自动给子域支配 |
+| M-003 | S1 / 局部义务关闭 | PASS-LOCAL + REPLAY-PASS | argument: current-crop-integral, current-extra-fibre；numerical: affine-majorant-slope | 第8轮真实80637受影响切换父格逐格重放，40000优先父格交集为零，全部1011131斜率实跑；可限制密度证明见06。上游正乘积定理仍待最终验收 |
 | M-004 | S2 | PATCH | coefficient-appendix: 三槽 W 备用分解 | 02 的首次失败容量恢复不变量；核实完整初始化与局部余量 |
 | M-005 | S2 | PATCH + OPEN | numerical-appendix: upper density | 03 中 I1,I3 公式重建及 I1/尾项实算；I3c 对应真实策略仍待验 |
 | A-006 | S1 | OPEN | analytic-appendix: ana:spectral-polynomial 等 | 完整外部谱输入适用性、全权重清理、均匀误差，按原文逐式验收 |
@@ -31,7 +31,9 @@ sv:twenty-one-weight / sv:band-counts：二十一项双筛权重，四个 band �
 | L-012 | S1 | PARTIAL REPLAY-PASS | paired rectangles 17572 | 第7轮官方逐格几何、质量区间、loss proxy及预算通过；parent restriction / actual switched majorant 仍待验 |
 | N-013 | S1 | PARTIAL REPLAY-PASS | Appendix I verification-scope | 第7轮47个 finite-data 成员及2个入口通过；整包SHA256、其余5个入口与积分原始见证仍待验 |
 
-M-003 的具体注意：若 T_B 是**同一个非负切换核** k_B 的整盒精确质量，A_B≥K0 T_B 且 slope≤A_B/K0，则 A'_B≥K T_B；当 T_B>0 时 A'_B/T_B*k_B 是点态支配 K*k_B 的分配，且积分恰为 A'_B。只有证明实际旧账本确实使用此单元同核分配、没有非对应几何、并合法限制到删除后的补集，才能扣去所证明的 deleted mass。不能简单拿任意整盒上界减掉另一种局部估计。零质量单列。冻结稿称已做该分配；本轮未取得实际每格证书，因此保持 OPEN。
+M-003 的具体注意：若 T_B 是**同一个非负切换核** k_B 的整盒精确质量，A_B≥K0 T_B 且 slope≤A_B/K0，则 A'_B≥K T_B；当 T_B>0 时 A'_B/T_B*k_B 是点态支配 K*k_B 的分配，且积分恰为 A'_B。只有证明实际旧账本确实使用此单元同核分配、没有非对应几何、并合法限制到删除后的补集，才能扣去所证明的 deleted mass。不能简单拿任意整盒上界减掉另一种局部估计。零质量单列。这段是第1–7轮的历史疑点。第8轮已通过真实父格切换收益及斜率重算、priority无交集和同核密度分配补齐，见06；不再保持 M-003 为 OPEN。
+
+第8轮新增：[06-paired-parent-round8.md](06-paired-parent-round8.md)；负项局部支配及父格归属已关闭 M-003。L-012 的正项 literal L6 floor 与实际完整 pair lower ledger 仍需核验，U10/U11 未受影响的旧父格、priority 子格积分仍归 L-011。N-014（复现缺口）：1106包 record-0510 引用的原始 priority gzip 不在其中央目录中，已从10月10日历史公开包取回并与当前行和两完整斜率流精确绑定；单包自包含性尚需补足，不构成已证实数学错误。
 
 第7轮新增实跑及真实证书对应：[05-actual-certificate-round7.md](05-actual-certificate-round7.md)。此前“待获取数据”的说明是历史阶段；现在 finite-data 已取得并核对，但完整原始 ZIP 与大型见证还未全面验收。
 
