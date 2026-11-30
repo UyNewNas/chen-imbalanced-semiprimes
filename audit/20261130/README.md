@@ -20,6 +20,8 @@
 | [round9_pair_floor.py](round9_pair_floor.py) / [round9_independent_proxy.py](round9_independent_proxy.py) | 实际原算法全网格重放与独立区间代理、纤维积分及预算复算 |
 | [08-seed-actions-round10.md](08-seed-actions-round10.md) | 第10轮：独立种子、70 W1基底、36 W2粗基底及全部反馈权重，解析闭包 |
 | [round10_actions.py](round10_actions.py) | 独立160位有理数区间、仿射墙排列和显式级数余项，实际全部106作用输入复算 |
+| [09-variable-kernel-round11.md](09-variable-kernel-round11.md) | 第11轮：36 W2变量核完整网格重生成、逐盒独立下界及发布缺口 |
+| [round11_variable_kernel.py](round11_variable_kernel.py) / [round11_results.json](round11_results.json) | 6780312候选盒，6648710原有效收益盒，396项精确计算结果 |
 | [replay_round5.py](replay_round5.py) | 独立有理数复算 G5/G6、D(10)、尾项、上界账本 |
 | [replay_round6.py](replay_round6.py) | 独立有理数复算 G1 导数表、I1 和网格计数 |
 
@@ -52,6 +54,8 @@
 
 第十轮：独立初始普通种子 .020339356541793325、反馈 .13040708227043699 严格覆盖原稿；70 W1最终基底、1858反馈权重、200 Buchstab权重、36 W2的216基础分项/468闭式质量及9902反馈权重全数重算通过。W2最终常数覆盖以保存变量核额外收益有效为条件，559560+6089150变量核盒仍待验，P3/P4解析供应者尚未最终验收。详见08。
 
+第十一轮：全部36个W2变量核24分网格实际重生成；6780312候选盒、6648710原正收益盒及396项账本完全匹配。独立Q160 Mercator与相关分母逐盒覆盖，T4变量收益条件解除。原NPZ未出现在两公开包中央目录（N-015），本轮用确定性重生成补足数值端点，不称原NPZ字节核验。T5实际U3/U4插入及marked-family解析供应者仍待验。详见09。
+
 ## 运行方式
 
 从仓库根目录运行：
@@ -64,6 +68,7 @@
     python audit/20261130/round9_pair_floor.py /path/to/numerical-supplement
     python audit/20261130/round9_independent_proxy.py /path/to/numerical-supplement
     python audit/20261130/round10_actions.py /path/to/numerical-supplement
+    python audit/20261130/round11_variable_kernel.py /path/to/numerical-supplement /path/outside/supplement/round11_results.json
 
 只依赖 Python 标准库；脚本不下载补充包，不修改输入。需要补充包时从正式发布说明取得并核对 SHA256SUMS.txt，然后依据 Appendix I 的证书字段追溯到具体见证。第六轮没有运行冻结版七条完整验证命令。
 
