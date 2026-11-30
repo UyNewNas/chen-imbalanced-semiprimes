@@ -14,6 +14,8 @@
 | [04-lower-and-open-obligations.md](04-lower-and-open-obligations.md) | Chen 权重、配对删除、双筛递推、问题登记与形式化卡点检索 |
 | [05-actual-certificate-round7.md](05-actual-certificate-round7.md) | 第 7 轮：真实 1106 finite-data、独立 430 代递推、I3c/G1–G3 绑定、正式验证器 |
 | [replay_round7.py](replay_round7.py) | 使用正式数值补充包独立重放整数递推、47 项文件哈希与账本对应 |
+| [06-paired-parent-round8.md](06-paired-parent-round8.md) | 第8轮：M-003 真实父格、优先替换、斜率所有权及局部密度支配 |
+| [round8_parent_scan.py](round8_parent_scan.py) / [round8_priority.py](round8_priority.py) | 实际执行的1190700行扫描、80637受影响格复算、40000优先父格及全斜率流重放 |
 | [replay_round5.py](replay_round5.py) | 独立有理数复算 G5/G6、D(10)、尾项、上界账本 |
 | [replay_round6.py](replay_round6.py) | 独立有理数复算 G1 导数表、I1 和网格计数 |
 
@@ -40,6 +42,8 @@
 
 第七轮：从 Zenodo 分段提取全部 47 个 finite-data 文件，正式 reproduce-data/verify-finite-data 两个入口均实际通过；独立重放最终 400 项完全相等。I3c、G1–G3 已绑定真实证书记录，未重算大型积分。原始 ZIP 整包 SHA256 尚未比较。详见 05。
 
+第八轮：全1190700行实际基础父格及80637个受影响切换格复算通过。通过10月10日历史公开包补取1106缺失的priority压缩见证，与1106逐父绑定、516779子格完整几何和账本、两个掩码无优先交集、1011131个保留切换斜率及两个完整流均通过。M-003 局部义务关闭；1106单包自包含缺口 N-014 记录在06。其余父格、优先子格的积分与 L6 原始正项估计仍需验收。
+
 ## 运行方式
 
 从仓库根目录运行：
@@ -47,6 +51,8 @@
     python audit/20261130/replay_round5.py
     python audit/20261130/replay_round6.py
     python audit/20261130/replay_round7.py /path/to/numerical-supplement
+    python audit/20261130/round8_parent_scan.py /path/to/numerical-supplement
+    python audit/20261130/round8_priority.py /path/to/numerical-supplement /path/to/chen-numerical-evidence-20261010-renewal-v2
 
 只依赖 Python 标准库；脚本不下载补充包，不修改输入。需要补充包时从正式发布说明取得并核对 SHA256SUMS.txt，然后依据 Appendix I 的证书字段追溯到具体见证。第六轮没有运行冻结版七条完整验证命令。
 
