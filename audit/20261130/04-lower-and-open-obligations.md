@@ -1,4 +1,4 @@
-# Chen 下界与待办审查登记（第 1–8 轮）
+# Chen 下界与待办审查登记（第 1–9 轮）
 
 基准：[argument.tex](../../paper/release-20261106/en/argument.tex) 410–1009 行及 [sieve-appendix.tex](../../paper/release-20261106/en/sieve-appendix.tex) Appendix G，[numerical-appendix.tex](../../paper/release-20261106/en/numerical-appendix.tex) Appendix I。此前数轮主要审查解析分布及上界；此处保留第一轮已验收的组合步骤和未解决下界义务。
 
@@ -27,13 +27,13 @@ sv:twenty-one-weight / sv:band-counts：二十一项双筛权重，四个 band �
 | U-008 | S1 | OPEN | numerical-appendix: G1,G2,G3,I3c | 1106 完整证书的全盒/全 key / floor 重算及同一树绑定 |
 | U-009 | S1 | OPEN | G4,G7–G22，Full87 | 632104 cubes、87 域、父策略、同域增量、不重计及严格 margins |
 | L-010 | S1 | PARTIAL REPLAY-PASS | sv:finite-seed, num:table-seed, num:action-map | 第7轮248/312代下界与430代全部400值通过；仍需 seed/106 action 的积分与解析合法性 |
-| L-011 | S1 | OPEN | num:pair-lower-integrals, num:lower-sum | 十一项各实际普通或 switched 上下界、C3/C4/C5、restore slabs、成本斜率、表变化 |
-| L-012 | S1 | PARTIAL REPLAY-PASS | paired rectangles 17572 | 第7轮官方逐格几何、质量区间、loss proxy及预算通过；parent restriction / actual switched majorant 仍待验 |
+| L-011 | S1 | PARTIAL REPLAY-PASS | num:pair-lower-integrals, num:lower-sum | 第9轮 L6 原始完整网格 literal replay 已通过；L1/L2/L5/U3/U4及其余实际普通或 switched 积分、C3/C4/C5、restore slabs、成本斜率、表变化仍待核验 |
+| L-012 | S1 / 局部义务关闭 | PASS-LOCAL + REPLAY-PASS | paired rectangles 17572 | 第8轮真实父格及限制 majorant 通过；第9轮完整 L6 524288 格与 17572 literal discarded floors 精确重放、独立 gross/loss proxy 和预算通过，详见06/07；h248 与 marked-family 解析合法性仍归上游 L-010、P3/P4 |
 | N-013 | S1 | PARTIAL REPLAY-PASS | Appendix I verification-scope | 第7轮47个 finite-data 成员及2个入口通过；整包SHA256、其余5个入口与积分原始见证仍待验 |
 
 M-003 的具体注意：若 T_B 是**同一个非负切换核** k_B 的整盒精确质量，A_B≥K0 T_B 且 slope≤A_B/K0，则 A'_B≥K T_B；当 T_B>0 时 A'_B/T_B*k_B 是点态支配 K*k_B 的分配，且积分恰为 A'_B。只有证明实际旧账本确实使用此单元同核分配、没有非对应几何、并合法限制到删除后的补集，才能扣去所证明的 deleted mass。不能简单拿任意整盒上界减掉另一种局部估计。零质量单列。这段是第1–7轮的历史疑点。第8轮已通过真实父格切换收益及斜率重算、priority无交集和同核密度分配补齐，见06；不再保持 M-003 为 OPEN。
 
-第8轮新增：[06-paired-parent-round8.md](06-paired-parent-round8.md)；负项局部支配及父格归属已关闭 M-003。L-012 的正项 literal L6 floor 与实际完整 pair lower ledger 仍需核验，U10/U11 未受影响的旧父格、priority 子格积分仍归 L-011。N-014（复现缺口）：1106包 record-0510 引用的原始 priority gzip 不在其中央目录中，已从10月10日历史公开包取回并与当前行和两完整斜率流精确绑定；单包自包含性尚需补足，不构成已证实数学错误。
+第8轮新增：[06-paired-parent-round8.md](06-paired-parent-round8.md)；负项局部支配及父格归属已关闭 M-003。当时 L-012 的正项 literal L6 floor 与实际完整 pair lower ledger 尚待核验（第9轮已补齐），U10/U11 未受影响的旧父格、priority 子格积分仍归 L-011。N-014（复现缺口）：1106包 record-0510 引用的原始 priority gzip 不在其中央目录中，已从10月10日历史公开包取回并与当前行和两完整斜率流精确绑定；单包自包含性尚需补足，不构成已证实数学错误。
 
 第7轮新增实跑及真实证书对应：[05-actual-certificate-round7.md](05-actual-certificate-round7.md)。此前“待获取数据”的说明是历史阶段；现在 finite-data 已取得并核对，但完整原始 ZIP 与大型见证还未全面验收。
 
@@ -49,6 +49,8 @@ M-003 的具体注意：若 T_B 是**同一个非负切换核** k_B 的整盒精
 | P5 | lem:current-full-weight, lem:current-paired-injection, sv:finite-seed, sv:two-step-admissibility, eq:current-lower-derived, num:lower-sum | 本文 |
 
 模块对应只作检索建议，以实际形式化仓库固定公式表为准；不将稿外经典输入新增为稿内任务。遇到失败先看对应数学补证，区分 S1 与 S2；不得用 arbitrary archive/row 参数代替真实 archive，或用可编译的接口伪称主定理闭合。
+
+第9轮新增：[07-L6-saved-floor-round9.md](07-L6-saved-floor-round9.md)；完整 L6 的两个 512×512 网格及原始17572个删除格逐个精确重放通过。独立192项 Mercator 区间计算覆盖全部删除的原下界、旧 gross 和新增 fibre gross；配对局部义务 L-012 关闭。下一步优先 L-010 的种子及106 action 的解析有效性和原始 directed integral 数据，不重复已完成的430代整数递推。所有结论仍依赖 P3/P4、实际 marked-family sieve 等尚未完成最终验收的上游义务。
 
 ## 后续审查优先级
 
