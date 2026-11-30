@@ -16,6 +16,8 @@
 | [replay_round7.py](replay_round7.py) | 使用正式数值补充包独立重放整数递推、47 项文件哈希与账本对应 |
 | [06-paired-parent-round8.md](06-paired-parent-round8.md) | 第8轮：M-003 真实父格、优先替换、斜率所有权及局部密度支配 |
 | [round8_parent_scan.py](round8_parent_scan.py) / [round8_priority.py](round8_priority.py) | 实际执行的1190700行扫描、80637受影响格复算、40000优先父格及全斜率流重放 |
+| [07-L6-saved-floor-round9.md](07-L6-saved-floor-round9.md) | 第9轮：完整 L6 524288 格、17572 literal floors、独立 Mercator 损失和收益复算 |
+| [round9_pair_floor.py](round9_pair_floor.py) / [round9_independent_proxy.py](round9_independent_proxy.py) | 实际原算法全网格重放与独立区间代理、纤维积分及预算复算 |
 | [replay_round5.py](replay_round5.py) | 独立有理数复算 G5/G6、D(10)、尾项、上界账本 |
 | [replay_round6.py](replay_round6.py) | 独立有理数复算 G1 导数表、I1 和网格计数 |
 
@@ -44,6 +46,8 @@
 
 第八轮：全1190700行实际基础父格及80637个受影响切换格复算通过。通过10月10日历史公开包补取1106缺失的priority压缩见证，与1106逐父绑定、516779子格完整几何和账本、两个掩码无优先交集、1011131个保留切换斜率及两个完整流均通过。M-003 局部义务关闭；1106单包自包含缺口 N-014 记录在06。其余父格、优先子格的积分与 L6 原始正项估计仍需验收。
 
+第九轮：原始 Q80 pair_cell 全部524288格 L6 重放与冻结端点完全相等，17572个删除格的原始 floor 逐个相等。独立160位 Mercator 代理总上界 .002334884136359813 < .002334885，全部旧/额外 gross 和预算通过；L-012 局部义务关闭，上游 h248/marked-family 的解析合法性及其他基线项仍待验收。详见07。
+
 ## 运行方式
 
 从仓库根目录运行：
@@ -53,6 +57,8 @@
     python audit/20261130/replay_round7.py /path/to/numerical-supplement
     python audit/20261130/round8_parent_scan.py /path/to/numerical-supplement
     python audit/20261130/round8_priority.py /path/to/numerical-supplement /path/to/chen-numerical-evidence-20261010-renewal-v2
+    python audit/20261130/round9_pair_floor.py /path/to/numerical-supplement
+    python audit/20261130/round9_independent_proxy.py /path/to/numerical-supplement
 
 只依赖 Python 标准库；脚本不下载补充包，不修改输入。需要补充包时从正式发布说明取得并核对 SHA256SUMS.txt，然后依据 Appendix I 的证书字段追溯到具体见证。第六轮没有运行冻结版七条完整验证命令。
 
