@@ -1,0 +1,4618 @@
+{
+  "scope": "Regenerated full grid; historical NPZ row files absent; literal totals exact, independent lower bounds cover every regenerated literal cell",
+  "actions": [
+    {
+      "action": 1,
+      "parameters": [
+        "11/5",
+        "227/50",
+        "353/100",
+        "29/10",
+        "61/25"
+      ],
+      "visited": 183954,
+      "accepted": 179734,
+      "independent_positive": 179880,
+      "literal_seed_gain": "6654230782094476349967951/241785163922925834941235200000",
+      "independent_seed_gain": "6655711940207104541175409/241785163922925834941235200000",
+      "margin": "1481158112628191375409/241785163922925834941235200000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "29008096234995105539",
+          "independent_Q80": "29008470821791066579",
+          "correlated_improvements": 36,
+          "literal_stream_sha256": "8e2350610b3b40bef11b6a900b89ad99ae390b154941040b886227ba7ad073e4"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "56875019616373656803",
+          "independent_Q80": "56889170852726344418",
+          "correlated_improvements": 1886,
+          "literal_stream_sha256": "c0b4aff9d41cc043b426390651a18a249b05e0496dfd8985c478b4a21b40e76b"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 71956,
+          "independent_positive": 72102,
+          "literal_Q80": "7622902761467229021",
+          "independent_Q80": "7628098324348711546",
+          "correlated_improvements": 1524,
+          "literal_stream_sha256": "980a00d6afc8d0574aa77f787ed20ba7db253428c66d86160c77542ca149b771"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "4901689015115861666",
+          "independent_Q80": "4903872095472813868",
+          "correlated_improvements": 961,
+          "literal_stream_sha256": "e342b789f181c2867440694cf04e83eef330a8427481b0b6d2a3d89e9f611734"
+        }
+      ]
+    },
+    {
+      "action": 2,
+      "parameters": [
+        "11/5",
+        "24/5",
+        "353/100",
+        "29/10",
+        "47/20"
+      ],
+      "visited": 185978,
+      "accepted": 179730,
+      "independent_positive": 179746,
+      "literal_seed_gain": "11359082136569184328485881/48357032784585166988247040000",
+      "independent_seed_gain": "56797952620703394974025261/241785163922925834941235200000",
+      "margin": "2541937857473331625261/241785163922925834941235200000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 2024,
+          "accepted": 2024,
+          "independent_positive": 2024,
+          "literal_Q80": "724391345089885938985",
+          "independent_Q80": "724391345089885939005",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "597c70a64fd8e9ce9f104faa059c9fa0699a6ac8ec1e8a09d1da51d9f5e2a9c8"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "53985214635995826868",
+          "independent_Q80": "53995418100141474050",
+          "correlated_improvements": 311,
+          "literal_stream_sha256": "90c0f393c44661b4034853a4c48e3dad68e78af0e6b0e67cd709329d6c3579c4"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "58332403313068496551",
+          "independent_Q80": "58359671549559614825",
+          "correlated_improvements": 2376,
+          "literal_stream_sha256": "0ae9668b09c43afc937a4d59fddbee4a5027a2a52ffac10e71c2b232274fb751"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 69928,
+          "independent_positive": 69944,
+          "literal_Q80": "2494996607255987250",
+          "independent_Q80": "2495114589945779066",
+          "correlated_improvements": 82,
+          "literal_stream_sha256": "028903da12e234ae3bb5ce4af7fb402de1967b938861103a818342714311a43d"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "728761672445632841",
+          "independent_Q80": "728764054329642573",
+          "correlated_improvements": 5,
+          "literal_stream_sha256": "0825072ec539a7f0dde749abca36fbc0e2e8ba744a2922b33e6c259581135a3b"
+        }
+      ]
+    },
+    {
+      "action": 3,
+      "parameters": [
+        "21/10",
+        "24/5",
+        "353/100",
+        "29/10",
+        "117/50"
+      ],
+      "visited": 206426,
+      "accepted": 200096,
+      "independent_positive": 200105,
+      "literal_seed_gain": "131522129233046125408407897/120892581961462917470617600000",
+      "independent_seed_gain": "131524025663977301305982037/120892581961462917470617600000",
+      "margin": "1896430931175897582037/120892581961462917470617600000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 2024,
+          "accepted": 2024,
+          "independent_positive": 2024,
+          "literal_Q80": "993393262785805358936",
+          "independent_Q80": "993393262785805358955",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "bdf39114328231b4f881b5418baf49a7638ad623873b7c04930b2fd20bbb5332"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 6624,
+          "accepted": 6624,
+          "independent_positive": 6624,
+          "literal_Q80": "2705115629374303954111",
+          "independent_Q80": "2705115629374303954152",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "82426131be953bbbf035f81af80f2107629c32a1aaad3c8389d91d57e50046d8"
+        },
+        {
+          "term": 15,
+          "visited": 13824,
+          "accepted": 13823,
+          "independent_positive": 13823,
+          "literal_Q80": "20446228008396332542",
+          "independent_Q80": "20446228008396332581",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "deb4426fb343e6b5e4149c7259f4c7e37fc2e857455cacb8be8cd320edb63180"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "57462730979424512327",
+          "independent_Q80": "57475181184962407075",
+          "correlated_improvements": 345,
+          "literal_stream_sha256": "e8444d9a20c6fa0065b42f0a228efe253c109a917c8aa5dc6854822fb92f92e0"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "97195913217220140929",
+          "independent_Q80": "97239412730421675479",
+          "correlated_improvements": 2034,
+          "literal_stream_sha256": "93aff1e00408f1aefe1469863eb164f5b6abd5100a006dd64af6f9b34fa37c6b"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 69847,
+          "independent_positive": 69856,
+          "literal_Q80": "11280966900364836014",
+          "independent_Q80": "11281108840217692610",
+          "correlated_improvements": 22,
+          "literal_stream_sha256": "7cd8530c34c318e6e44b7629407dec1fe727d571c5855358cdcdd282fe5e7233"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "5199154566754653467",
+          "independent_Q80": "5199154566754653594",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3ce6ab39fb7fc7d5feaae7bae7adbe416c661e9accafeb1909107ff291b364a"
+        }
+      ]
+    },
+    {
+      "action": 4,
+      "parameters": [
+        "101/50",
+        "9707/2000",
+        "89/25",
+        "14663/5000",
+        "11667/5000"
+      ],
+      "visited": 206426,
+      "accepted": 200094,
+      "independent_positive": 200103,
+      "literal_seed_gain": "614177791996813526785767217/241785163922925834941235200000",
+      "independent_seed_gain": "307091867325624738555327021/120892581961462917470617600000",
+      "margin": "2971327217975162527021/120892581961462917470617600000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 2024,
+          "accepted": 2024,
+          "independent_positive": 2024,
+          "literal_Q80": "1261763587620812361544",
+          "independent_Q80": "1261763587620812361559",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "10593138951efafebc997d36212dd4ab5d44a3feb131240940c6a0d2fe607ce2"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 6624,
+          "accepted": 6624,
+          "independent_positive": 6624,
+          "literal_Q80": "7213827610696917848003",
+          "independent_Q80": "7213827610696917848055",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "5ff61038ca6455c9e696191423600224b2bf01f1629855c8c60240c4cef512ad"
+        },
+        {
+          "term": 15,
+          "visited": 13824,
+          "accepted": 13823,
+          "independent_positive": 13823,
+          "literal_Q80": "316022772505110026284",
+          "independent_Q80": "316022772505110026329",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "065aa331b9d22cbbef8a6f77d55587793a92854ea96a42cc5d35840ff44af180"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "79905889546330248811",
+          "independent_Q80": "79921986843855261564",
+          "correlated_improvements": 345,
+          "literal_stream_sha256": "7147bbde419319942cef6abcfbde1d798a67f92cb629417e3f600be457752c60"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "165453748742928364626",
+          "independent_Q80": "165525149744176156115",
+          "correlated_improvements": 1914,
+          "literal_stream_sha256": "c9aa8af6cbf2be940645566fda4cedc91c432a0635b1d4019b99b05280f17555"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 69845,
+          "independent_positive": 69854,
+          "literal_Q80": "29962509830069975094",
+          "independent_Q80": "29962895919353047292",
+          "correlated_improvements": 21,
+          "literal_stream_sha256": "df4a544d873219e93923bd85ab3764a187ff032e50e26c23e394dd4bff84655b"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "15981285882119124081",
+          "independent_Q80": "15981285882119124204",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "fa6ce2fd242aaa7b32962f842c37a38bcc78f81ce882a19d49b0725edecde93b"
+        }
+      ]
+    },
+    {
+      "action": 5,
+      "parameters": [
+        "51/25",
+        "46871/10000",
+        "18297/5000",
+        "28913/10000",
+        "11909/5000"
+      ],
+      "visited": 190578,
+      "accepted": 184385,
+      "independent_positive": 184421,
+      "literal_seed_gain": "284666925903304306742202711/241785163922925834941235200000",
+      "independent_seed_gain": "142335179977632321356920379/120892581961462917470617600000",
+      "margin": "1717025980167985820379/120892581961462917470617600000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 6624,
+          "accepted": 6624,
+          "independent_positive": 6624,
+          "literal_Q80": "4017397479963517709858",
+          "independent_Q80": "4017397479963517709913",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "52cdbfcc14416048cbe3f9867026afea7c3741591cc1f0d2d32b540131aefccd"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "40396337818144700102",
+          "independent_Q80": "40400792740755353687",
+          "correlated_improvements": 221,
+          "literal_stream_sha256": "9503e3d7bee2d40cc79969fe7424d89762ed58be05196e7d51ad2bf007fe1779"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "98525109139001897596",
+          "independent_Q80": "98568211007590067676",
+          "correlated_improvements": 2150,
+          "literal_stream_sha256": "4eef613803d17194967e1c7616386f3319040c6a3ba3c373fa1adc7b3a5a3688"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 69983,
+          "independent_positive": 70019,
+          "literal_Q80": "27230457690920977844",
+          "independent_Q80": "27232815330604401247",
+          "correlated_improvements": 138,
+          "literal_stream_sha256": "75f8002fa85e4ac5cb86a9a4ca9c944d65d03dfdd456a3b8359447b7d966c549"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "26316568793586437669",
+          "independent_Q80": "26317439673938251559",
+          "correlated_improvements": 53,
+          "literal_stream_sha256": "82c43bfdc58ee9ca1e811d4d3dff97aa9e7096250802fc755c7ac5022e761b51"
+        }
+      ]
+    },
+    {
+      "action": 6,
+      "parameters": [
+        "103/50",
+        "24/5",
+        "7119/2000",
+        "2931/1000",
+        "4679/2000"
+      ],
+      "visited": 206426,
+      "accepted": 200113,
+      "independent_positive": 200125,
+      "literal_seed_gain": "406551275232933174315666063/241785163922925834941235200000",
+      "independent_seed_gain": "406556517662663358251395197/241785163922925834941235200000",
+      "margin": "5242429730183935795197/241785163922925834941235200000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 2024,
+          "accepted": 2024,
+          "independent_positive": 2024,
+          "literal_Q80": "1074245733480913313738",
+          "independent_Q80": "1074245733480913313751",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "69112894576ad013e66be3723e514c70b27f2d9926841ab1152a417be04506c6"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 6624,
+          "accepted": 6624,
+          "independent_positive": 6624,
+          "literal_Q80": "4586774014680973430780",
+          "independent_Q80": "4586774014680973430843",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "34703f8a0e1d3149f2e57cfc7a6c7d7ee23a8e4945b64d6b4c17d6d70e2733d2"
+        },
+        {
+          "term": 15,
+          "visited": 13824,
+          "accepted": 13823,
+          "independent_positive": 13823,
+          "literal_Q80": "103906158508076932568",
+          "independent_Q80": "103906158508076932606",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "67cf6f134b04ee88de619e181c689a5feeb29fec38936b86bf15f99855f8fcc2"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "76038239345096925655",
+          "independent_Q80": "76052596444919351160",
+          "correlated_improvements": 328,
+          "literal_stream_sha256": "5434728efb0bda4a4f7b7e18ead917fbd073b5a98f8faffaec6662748efe8d80"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "141508745999863032401",
+          "independent_Q80": "141571443261877560490",
+          "correlated_improvements": 2072,
+          "literal_stream_sha256": "8578ea7d9120f86057363e478750dcb1eff9590917e4835260d6dfd39965e2a2"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 69864,
+          "independent_positive": 69876,
+          "literal_Q80": "20142169065992398832",
+          "independent_Q80": "20142643649129253202",
+          "correlated_improvements": 34,
+          "literal_stream_sha256": "b992e1964a0f6a83a2e8111ca87cac9a2f520a68314a71c2c89e8bfc15fbe1f0"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "9767186999256318703",
+          "independent_Q80": "9767186999256318811",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "d671be183bf57e8611f04a1370f8eb3f929856eee0f19cdd3543f2b0e4ba79a0"
+        }
+      ]
+    },
+    {
+      "action": 7,
+      "parameters": [
+        "52/25",
+        "1863/400",
+        "181/50",
+        "7253/2500",
+        "23819/10000"
+      ],
+      "visited": 190578,
+      "accepted": 184445,
+      "independent_positive": 184487,
+      "literal_seed_gain": "19250975069264830977125411/24178516392292583494123520000",
+      "independent_seed_gain": "9625654428355133272260063/12089258196146291747061760000",
+      "margin": "166893722717783700063/12089258196146291747061760000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 6624,
+          "accepted": 6624,
+          "independent_positive": 6624,
+          "literal_Q80": "2673582815475380257050",
+          "independent_Q80": "2673582815475380257099",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "b8745f5c47293f9db0a71665b15edcf4e3747300f65e1bb328926a4970503cac"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "44466936216622064715",
+          "independent_Q80": "44471528901474378562",
+          "correlated_improvements": 203,
+          "literal_stream_sha256": "41c995b47a20f40cccd44b145ac03a87a9ead576407fb76b2f003054d9dd0bf9"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "95362968708096719626",
+          "independent_Q80": "95405004650955834367",
+          "correlated_improvements": 2290,
+          "literal_stream_sha256": "c677470c2e998a53064bf2e7b05265bb8916b457667cd20bddfd0e84e565a3ca"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 70043,
+          "independent_positive": 70085,
+          "literal_Q80": "18997933013755206208",
+          "independent_Q80": "19000094998587948056",
+          "correlated_improvements": 184,
+          "literal_stream_sha256": "c8c58570d03b8bbbc9aea72f34f12df4807766396b6941d4e5b33b0320eee70e"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "14566537799389216091",
+          "independent_Q80": "14567110153679155456",
+          "correlated_improvements": 67,
+          "literal_stream_sha256": "91ad262c64f534282a82f5e83014497bb76bcdeb6f98cf18acab5d4ee310bb0c"
+        }
+      ]
+    },
+    {
+      "action": 8,
+      "parameters": [
+        "21/10",
+        "46399/10000",
+        "18099/5000",
+        "1451/500",
+        "23813/10000"
+      ],
+      "visited": 192602,
+      "accepted": 186498,
+      "independent_positive": 186540,
+      "literal_seed_gain": "36208003241064121027410739/60446290980731458735308800000",
+      "independent_seed_gain": "36208798886061876747366173/60446290980731458735308800000",
+      "margin": "795644997755719966173/60446290980731458735308800000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 2024,
+          "accepted": 2024,
+          "independent_positive": 2024,
+          "literal_Q80": "7622516187632463527",
+          "independent_Q80": "7622516187632463541",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "5da351c2b49e5f564c601cd15c4d7d2969f37822f2b8b72bee46ddbdeed122ef"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 6624,
+          "accepted": 6624,
+          "independent_positive": 6624,
+          "literal_Q80": "1972937676458098724495",
+          "independent_Q80": "1972937676458098724548",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "c506d9f06a41debc9725f8302b3aafd7d18deebc9e9bf40676708217ffe3cd06"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "44989169827605250938",
+          "independent_Q80": "44993867144868525238",
+          "correlated_improvements": 203,
+          "literal_stream_sha256": "60f6ada7e416d08ca1ed9ab78d81ae8f28ae80e74a22ecf84097924d8642bae3"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "90254392580612944739",
+          "independent_Q80": "90294407500618043198",
+          "correlated_improvements": 2343,
+          "literal_stream_sha256": "025ca4e1ddc8dedbb46bcf70b02319eef5dec1b19381ea0f4e633803be3daabf"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 70072,
+          "independent_positive": 70114,
+          "literal_Q80": "15286001408985422811",
+          "independent_Q80": "15287862476451043220",
+          "correlated_improvements": 205,
+          "literal_stream_sha256": "b9d0c6b6f2e7534d0e78bbeee8be408aa2042024a4ab340e051a0c894b529040"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "10793633771414771414",
+          "independent_Q80": "10794126823637001723",
+          "correlated_improvements": 78,
+          "literal_stream_sha256": "5b8512c8a74aacd03dc1f0ae1aa2ad573579647afe90e731c637a15ff8ecde50"
+        }
+      ]
+    },
+    {
+      "action": 9,
+      "parameters": [
+        "21/10",
+        "47873/10000",
+        "89/25",
+        "14623/5000",
+        "23379/10000"
+      ],
+      "visited": 206426,
+      "accepted": 200112,
+      "independent_positive": 200124,
+      "literal_seed_gain": "135121266475350607617371833/120892581961462917470617600000",
+      "independent_seed_gain": "135123546077807670633211371/120892581961462917470617600000",
+      "margin": "2279602457063015911371/120892581961462917470617600000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 2024,
+          "accepted": 2024,
+          "independent_positive": 2024,
+          "literal_Q80": "1123468361793200602766",
+          "independent_Q80": "1123468361793200602788",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "c6dbfb7866b6a6da733ba533491a4768198ccb868784050f6e88b078c5317d71"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 6624,
+          "accepted": 6624,
+          "independent_positive": 6624,
+          "literal_Q80": "2666134170217533329271",
+          "independent_Q80": "2666134170217533329320",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "c0eef54d00557832ee310259047eb91a5cbdbbc3e5319a0177909260649a80e8"
+        },
+        {
+          "term": 15,
+          "visited": 13824,
+          "accepted": 13823,
+          "independent_positive": 13823,
+          "literal_Q80": "470334760319536247",
+          "independent_Q80": "470334760319536277",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "4e1d4d4546f95e2595e711aa9bfd0feb82569f442fb802c01ff6844fb61b5b07"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "72613623012661660689",
+          "independent_Q80": "72627918444810995955",
+          "correlated_improvements": 328,
+          "literal_stream_sha256": "04708d8d82e9ae7d8eb9f066538b2ef3a8d09def82f8486f3dfe28f0d4fe975a"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "116859257523089927318",
+          "independent_Q80": "116912133745214142470",
+          "correlated_improvements": 2132,
+          "literal_stream_sha256": "bba0a72cad9169c991baea4fcbc98f93719ae7ff9480b7fae8166e6c9f32aa7b"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 69863,
+          "independent_positive": 69875,
+          "literal_Q80": "11975745252727400480",
+          "independent_Q80": "11975998507342269252",
+          "correlated_improvements": 36,
+          "literal_stream_sha256": "7b6d106e46a6c335ad87c8eed9217aeb94a8f4f9d6db8cf6afe71d14ca793c37"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "5025823294017806243",
+          "independent_Q80": "5025823294017806356",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "9a8a190d667c9099cfa939398d02715d788f597ac0db65d23229f5ca85b2af77"
+        }
+      ]
+    },
+    {
+      "action": 10,
+      "parameters": [
+        "53/25",
+        "46681/10000",
+        "35999/10000",
+        "29037/10000",
+        "2977/1250"
+      ],
+      "visited": 192602,
+      "accepted": 186527,
+      "independent_positive": 186576,
+      "literal_seed_gain": "111987663103993953265232289/241785163922925834941235200000",
+      "independent_seed_gain": "55995337141639863425765787/120892581961462917470617600000",
+      "margin": "1505589642886793165787/120892581961462917470617600000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 2024,
+          "accepted": 2024,
+          "independent_positive": 2024,
+          "literal_Q80": "242520568272942338",
+          "independent_Q80": "242520568272942351",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "449679dcd8c00d8416446ded99073ca0c4c6d360fee423cb82ae57a3da50f749"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 6624,
+          "accepted": 6624,
+          "independent_positive": 6624,
+          "literal_Q80": "1504874527300781667308",
+          "independent_Q80": "1504874527300781667348",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e2b2529259403efc4d28cfc3e73dcbe0f943bc7202f20c44a628de7c3b3c5ff4"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "45639537768460653145",
+          "independent_Q80": "45644206479910245075",
+          "correlated_improvements": 203,
+          "literal_stream_sha256": "1103f1f375a21dc55805a58308a7bdcf6e54442671c40f5810863c8a7df447af"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "85448585425088305607",
+          "independent_Q80": "85486442800212550330",
+          "correlated_improvements": 2384,
+          "literal_stream_sha256": "ee6788ed42ac28017864f398b69730ce7c30939d945158f9caa4fd65ae2a8506"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 70101,
+          "independent_positive": 70150,
+          "literal_Q80": "12225571006834785399",
+          "independent_Q80": "12227180141129340508",
+          "correlated_improvements": 231,
+          "literal_stream_sha256": "e566bcc5edfe67634dc09836dff4ed678c6f30abc67655fa69eece05671c4d35"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "7726005353533788134",
+          "independent_Q80": "7726401688674411334",
+          "correlated_improvements": 88,
+          "literal_stream_sha256": "45cf8c18e451fc54a541cefa20adf8e9fb1213c98cc53cb3129b6da2e2cf50e2"
+        }
+      ]
+    },
+    {
+      "action": 11,
+      "parameters": [
+        "107/50",
+        "119/25",
+        "17897/5000",
+        "1822/625",
+        "23317/10000"
+      ],
+      "visited": 192602,
+      "accepted": 186276,
+      "independent_positive": 186282,
+      "literal_seed_gain": "90555617570328459678013809/120892581961462917470617600000",
+      "independent_seed_gain": "181115113942703346594302203/241785163922925834941235200000",
+      "margin": "3878802046427238302203/241785163922925834941235200000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 2024,
+          "accepted": 2024,
+          "independent_positive": 2024,
+          "literal_Q80": "1370269088128376167527",
+          "independent_Q80": "1370269088128376167547",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "67389ba127a9a37f05d92adfb6d3337e936b6bdf622f86d7aa7a38dbb08822c0"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 6624,
+          "accepted": 6624,
+          "independent_positive": 6624,
+          "literal_Q80": "1138682961105657847261",
+          "independent_Q80": "1138682961105657847306",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "f4973294806823beafa85dceb3a3252d7923e347a1ece166e4634ce342f3dbe4"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "69371858245360558459",
+          "independent_Q80": "69387392088166349066",
+          "correlated_improvements": 361,
+          "literal_stream_sha256": "ea85b64636f41ce3f0f64a67ccf0c4a136c0125b500b47ef69e1e106089f978c"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "91831714255007864525",
+          "independent_Q80": "91873461217028191280",
+          "correlated_improvements": 2136,
+          "literal_stream_sha256": "ccb93b53cd8d13deb2e0a1e8a4ff42329aef6e229e5bf5f67dfc129bf73601f8"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 69850,
+          "independent_positive": 69856,
+          "literal_Q80": "6102231643742878489",
+          "independent_Q80": "6102313444788294690",
+          "correlated_improvements": 21,
+          "literal_stream_sha256": "e6c908430ecc524bc7aa3e16dff758ccebba340eb187744c4140a6ca62ee2b3e"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "2149622932609343761",
+          "independent_Q80": "2149622932609343848",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "743490bd2c076c527cb27041d47e0cee040af49ac2e9ed503fe9a90510d697a3"
+        }
+      ]
+    },
+    {
+      "action": 12,
+      "parameters": [
+        "54/25",
+        "46397/10000",
+        "179/50",
+        "29109/10000",
+        "2977/1250"
+      ],
+      "visited": 192602,
+      "accepted": 186643,
+      "independent_positive": 186692,
+      "literal_seed_gain": "23062514600558330089977889/120892581961462917470617600000",
+      "independent_seed_gain": "46127737845965675295365481/241785163922925834941235200000",
+      "margin": "2708644849015115565481/241785163922925834941235200000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 2024,
+          "accepted": 2024,
+          "independent_positive": 2024,
+          "literal_Q80": "232243554009272508",
+          "independent_Q80": "232243554009272531",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e5bf7839c71b230aa9d521837830795cb322b3f3d3489bf441f543cdddbfc8cd"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 6624,
+          "accepted": 6624,
+          "independent_positive": 6624,
+          "literal_Q80": "544162920550453018516",
+          "independent_Q80": "544162920550453018568",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "758cefdadb45c46728155b045480372bd9f4f3fe0ece758bca6805cd7b83d064"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "48871914316017127150",
+          "independent_Q80": "48876667893538638668",
+          "correlated_improvements": 203,
+          "literal_stream_sha256": "6be53b5d1ed72380d657dca092908cffcd8c2f30abc11cf841974490a66c8596"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "77660273399540503815",
+          "independent_Q80": "77694003228064316456",
+          "correlated_improvements": 2458,
+          "literal_stream_sha256": "e91e001f51eb72267cf9c1a799e2e84d036a36532ccb6f19ae4fb2c50419b60b"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 70217,
+          "independent_positive": 70266,
+          "literal_Q80": "7489184143459850757",
+          "independent_Q80": "7490492497791800245",
+          "correlated_improvements": 308,
+          "literal_stream_sha256": "37c8fcb0256690967faf91192b42b9fc4abf8f74d0e8929ab4da7aa7255c82e7"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "3714657948241195916",
+          "independent_Q80": "3714923639896858431",
+          "correlated_improvements": 126,
+          "literal_stream_sha256": "906cbbfac69792190d79675eb0a6f833f08b99cb01b31e2bc699918e3ee8f471"
+        }
+      ]
+    },
+    {
+      "action": 13,
+      "parameters": [
+        "11/5",
+        "23199/5000",
+        "89/25",
+        "14597/5000",
+        "4763/2000"
+      ],
+      "visited": 185978,
+      "accepted": 180176,
+      "independent_positive": 180228,
+      "literal_seed_gain": "4396496457495129507033209/120892581961462917470617600000",
+      "independent_seed_gain": "2198836471154441076527287/60446290980731458735308800000",
+      "margin": "588242406876323027287/60446290980731458735308800000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 2024,
+          "accepted": 2024,
+          "independent_positive": 2024,
+          "literal_Q80": "2377214255728221366",
+          "independent_Q80": "2377214255728221391",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e84d53473406b1aa5be056408f662891c97c7236cd0d72c17858a205bbb3f69f"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "52939050496253118687",
+          "independent_Q80": "52943942987421375269",
+          "correlated_improvements": 185,
+          "literal_stream_sha256": "c80c9113e0083b9e9966bd2bb0390235d916bf40219aaf431c27763ab03d4b1a"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "68958692143920187961",
+          "independent_Q80": "68987501366451397511",
+          "correlated_improvements": 2489,
+          "literal_stream_sha256": "c9958546fdb66e65e418db61f2fce70e1066fb41981412b37166f6604d1da4d8"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 70374,
+          "independent_positive": 70426,
+          "literal_Q80": "4203921425272770482",
+          "independent_Q80": "4204853189776154528",
+          "correlated_improvements": 414,
+          "literal_stream_sha256": "d3dd33b9d26e743417ab382b1d8625082f49da5703388381089ea3ccf1bd2764"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "1558432419745546726",
+          "independent_Q80": "1558596404201199193",
+          "correlated_improvements": 201,
+          "literal_stream_sha256": "c2cc151bd1054c31052f3bf7975e3b88403515fa4fbd6113a8fb67bcb9833314"
+        }
+      ]
+    },
+    {
+      "action": 14,
+      "parameters": [
+        "11/5",
+        "47323/10000",
+        "17799/5000",
+        "7297/2500",
+        "4659/2000"
+      ],
+      "visited": 185978,
+      "accepted": 179670,
+      "independent_positive": 179676,
+      "literal_seed_gain": "103101076103352808476002813/241785163922925834941235200000",
+      "independent_seed_gain": "103104230675587443804494639/241785163922925834941235200000",
+      "margin": "3154572234635328494639/241785163922925834941235200000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 2024,
+          "accepted": 2024,
+          "independent_positive": 2024,
+          "literal_Q80": "1384785032234395631771",
+          "independent_Q80": "1384785032234395631788",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "bb285672c678bf767b65da4c1b7126cd0effce33e8700fa19464d19ed3d30fed"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "72557817951258449429",
+          "independent_Q80": "72574193966194113478",
+          "correlated_improvements": 361,
+          "literal_stream_sha256": "61ce4713e3b7532ed9861136a0cda97c8fb8de81d1e7c5ed16612c315958a49b"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "65123502791247036194",
+          "independent_Q80": "65153744603143566082",
+          "correlated_improvements": 2282,
+          "literal_stream_sha256": "0f6c5264e44f2bdef8e15ae4d7b2e44a4e1019c271a290a3536291ea7ef53954"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 69868,
+          "independent_positive": 69874,
+          "literal_Q80": "1855461882052327304",
+          "independent_Q80": "1855496212670484937",
+          "correlated_improvements": 33,
+          "literal_stream_sha256": "04b4832326777ec826d453b60abab34d9f3d5096d5a869cb877b7924b560f47e"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "413482961966836229",
+          "independent_Q80": "413482961966836296",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "b38eef451346e44079a230896396f62763cd0e001358676024e37bec4cf2dd3f"
+        }
+      ]
+    },
+    {
+      "action": 15,
+      "parameters": [
+        "56/25",
+        "45799/10000",
+        "89/25",
+        "1457/500",
+        "2977/1250"
+      ],
+      "visited": 185978,
+      "accepted": 180300,
+      "independent_positive": 180344,
+      "literal_seed_gain": "3559427679041846110959181/120892581961462917470617600000",
+      "independent_seed_gain": "71206556781472885117507/2417851639229258349412352000",
+      "margin": "18003200635962899507/2417851639229258349412352000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 2024,
+          "accepted": 2024,
+          "independent_positive": 2024,
+          "literal_Q80": "222174262218227373",
+          "independent_Q80": "222174262218227385",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "14166cdeed0b4bafaca63ada1620c4c2ac18826981503f2ffb7d766e4a301517"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "50314794849718934180",
+          "independent_Q80": "50319586366581236092",
+          "correlated_improvements": 203,
+          "literal_stream_sha256": "49f460aebda7e54467071ed1540bd9a7c8ab25f6e6087257c72fbd5337826522"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "52205530510320228007",
+          "independent_Q80": "52226815683009451115",
+          "correlated_improvements": 2492,
+          "literal_stream_sha256": "5a51976ae69390806ed58ff88d5f872a9c4a3045873335fa7fe6212c00e7199e"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 70498,
+          "independent_positive": 70542,
+          "literal_Q80": "1964150319261083195",
+          "independent_Q80": "1964595985842893532",
+          "correlated_improvements": 462,
+          "literal_stream_sha256": "bcb2944d6d3c42027b4386c11d3869a4431a8a1091b0fc55bc89c493df4aabe6"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "572271043466401643",
+          "independent_Q80": "572373157727427176",
+          "correlated_improvements": 357,
+          "literal_stream_sha256": "dca0fe72a8e035b488b25668c94b06ed1742acc9c761433f66d1a2dd4252578a"
+        }
+      ]
+    },
+    {
+      "action": 16,
+      "parameters": [
+        "56/25",
+        "2911/625",
+        "17899/5000",
+        "233/80",
+        "5843/2500"
+      ],
+      "visited": 185978,
+      "accepted": 179726,
+      "independent_positive": 179735,
+      "literal_seed_gain": "44131555010458657044386637/120892581961462917470617600000",
+      "independent_seed_gain": "88265481658452484551026391/241785163922925834941235200000",
+      "margin": "2371637535170462426391/241785163922925834941235200000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 2024,
+          "accepted": 2024,
+          "independent_positive": 2024,
+          "literal_Q80": "1193855222793470292524",
+          "independent_Q80": "1193855222793470292535",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "2d80771eb64287a686d8f1adfcd9d9d2eb4dce3844c90e5344adae7d518c3951"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "65512450310672607033",
+          "independent_Q80": "65526286411436856604",
+          "correlated_improvements": 345,
+          "literal_stream_sha256": "3a0ac2c099ffd419e268e2e1545b255e7d080bfcdeca50a22b60a12b322943fb"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "45070300454384312295",
+          "independent_Q80": "45091507970013576431",
+          "correlated_improvements": 2405,
+          "literal_stream_sha256": "f90a986c0756fc32b8dad08dd721ae01cfc63836298233387613b99dd20b481e"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 69924,
+          "independent_positive": 69933,
+          "literal_Q80": "730811196585117248",
+          "independent_Q80": "730840976527899578",
+          "correlated_improvements": 75,
+          "literal_stream_sha256": "3d9bcf68fe3dacd93e2c0fe5b78f8baa1a6364edb32755bb8bebc556f95c5526"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "131648864392752146",
+          "independent_Q80": "131649005600200641",
+          "correlated_improvements": 2,
+          "literal_stream_sha256": "e5a0c65c6dd95bc20693b8b1294a5c1b9afb07573f2b594fa401fba3cad1b7b2"
+        }
+      ]
+    },
+    {
+      "action": 17,
+      "parameters": [
+        "57/25",
+        "45393/10000",
+        "179/50",
+        "3641/1250",
+        "2977/1250"
+      ],
+      "visited": 185978,
+      "accepted": 180454,
+      "independent_positive": 180490,
+      "literal_seed_gain": "374072000727125057930657/15111572745182864683827200000",
+      "independent_seed_gain": "5986488714890255122014269/241785163922925834941235200000",
+      "margin": "1336703256254195214269/241785163922925834941235200000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 2024,
+          "accepted": 2024,
+          "independent_positive": 2024,
+          "literal_Q80": "232243554009272508",
+          "independent_Q80": "232243554009272531",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e5bf7839c71b230aa9d521837830795cb322b3f3d3489bf441f543cdddbfc8cd"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "49752556191838783376",
+          "independent_Q80": "49757332915772018997",
+          "correlated_improvements": 203,
+          "literal_stream_sha256": "29da988e6197f520b64a9d920eda3e797e9206599fb624bc39f82a767c30b624"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "37605594349874327782",
+          "independent_Q80": "37620366537410878207",
+          "correlated_improvements": 2479,
+          "literal_stream_sha256": "783911200d70277fc9d90f9ec77a0c8adeb333925d9c0d01ba3e673701200b90"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 70652,
+          "independent_positive": 70688,
+          "literal_Q80": "759787329494108164",
+          "independent_Q80": "759959864577163802",
+          "correlated_improvements": 502,
+          "literal_stream_sha256": "15d8bc7bf4543b57ad16bfb09bf1403269bbf87d4cce19a36ff584717c24b35a"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "162692347450967418",
+          "independent_Q80": "162739061566786814",
+          "correlated_improvements": 643,
+          "literal_stream_sha256": "34ff0ca6ec46bb3507dc0265e9a93febadae3742f5ad9b519ae500be51e701ba"
+        }
+      ]
+    },
+    {
+      "action": 18,
+      "parameters": [
+        "23/10",
+        "5599/1250",
+        "179/50",
+        "729/250",
+        "11907/5000"
+      ],
+      "visited": 185978,
+      "accepted": 180576,
+      "independent_positive": 180602,
+      "literal_seed_gain": "5930950040863015208856399/241785163922925834941235200000",
+      "independent_seed_gain": "118641729062782474299843/4835703278458516698824704000",
+      "margin": "22728245522170123843/4835703278458516698824704000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 2024,
+          "accepted": 2024,
+          "independent_positive": 2024,
+          "literal_Q80": "4739451064749208990",
+          "independent_Q80": "4739451064749209011",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "0cea8c5f55aff8b8f05b0b3869b0e82e7967e26a992ad4448a96080f35dfa2a8"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "51328986586117623417",
+          "independent_Q80": "51333835122788831913",
+          "correlated_improvements": 203,
+          "literal_stream_sha256": "8943a6b385cd4a6525f5cc359c83f99da80ca8f3a48350c7347bb08e3a340888"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "31141672601769253555",
+          "independent_Q80": "31153523240480909850",
+          "correlated_improvements": 2457,
+          "literal_stream_sha256": "e6e68f2197b404ab1056b8e41714bdc2aa0890f154b7d62ca0ae17be780ac24a"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 70774,
+          "independent_positive": 70800,
+          "literal_Q80": "428260110726741411",
+          "independent_Q80": "428345254129365815",
+          "correlated_improvements": 489,
+          "literal_stream_sha256": "0b24c35ce09f575774831e8e7f4d04b107e742976ecce21a284268e49467191f"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "72924403833008248",
+          "independent_Q80": "72946193923848261",
+          "correlated_improvements": 762,
+          "literal_stream_sha256": "25214ab61b12cf06e40d1cea33709a3af502f54dc4968d8463be8453b387a8c3"
+        }
+      ]
+    },
+    {
+      "action": 19,
+      "parameters": [
+        "58/25",
+        "5573/1250",
+        "18/5",
+        "29101/10000",
+        "2977/1250"
+      ],
+      "visited": 185978,
+      "accepted": 180631,
+      "independent_positive": 180651,
+      "literal_seed_gain": "4841886082473682076226021/241785163922925834941235200000",
+      "independent_seed_gain": "2421393786568290088733217/120892581961462917470617600000",
+      "margin": "450745331449050633217/120892581961462917470617600000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 2024,
+          "accepted": 2024,
+          "independent_positive": 2024,
+          "literal_Q80": "242572863805751368",
+          "independent_Q80": "242572863805751385",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "3ddb368380e1bc5fb94daf5bdbb4324b746da43ed0dabe283156ba43dcf9b501"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "48504606296394885537",
+          "independent_Q80": "48509350226386378177",
+          "correlated_improvements": 203,
+          "literal_stream_sha256": "755397300f4ce677f3178ed1f6db6b71bdaa8cb0520a7c699a408b5bf917686c"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "22622137443632955813",
+          "independent_Q80": "22630688235943540308",
+          "correlated_improvements": 2448,
+          "literal_stream_sha256": "cb8c4cb18826b7a53fea3fa028e3e6d63c7e54b00bcc002c3584c7139758d3bc"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 70829,
+          "independent_positive": 70849,
+          "literal_Q80": "203886023905547517",
+          "independent_Q80": "203916851551874149",
+          "correlated_improvements": 423,
+          "literal_stream_sha256": "19fd15faa8b69838b1479a08cf6a7a4f6476e9b77c7143837f53200ce1712213"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "32205356313893324",
+          "independent_Q80": "32211719923780867",
+          "correlated_improvements": 676,
+          "literal_stream_sha256": "c554a83ce2da876b944a7da05ebde51fdf152a8a8d431786937a3a473fe38ae8"
+        }
+      ]
+    },
+    {
+      "action": 20,
+      "parameters": [
+        "58/25",
+        "45569/10000",
+        "18099/5000",
+        "29057/10000",
+        "11619/5000"
+      ],
+      "visited": 185978,
+      "accepted": 179722,
+      "independent_positive": 179722,
+      "literal_seed_gain": "31231811788018020907814717/60446290980731458735308800000",
+      "independent_seed_gain": "24985692757445763714601787/48357032784585166988247040000",
+      "margin": "243327031346988361787/48357032784585166988247040000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 2024,
+          "accepted": 2024,
+          "independent_positive": 2024,
+          "literal_Q80": "1778840201363775904540",
+          "independent_Q80": "1778840201363775904552",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "d0eed15a65b78bd16b40c6c74f7a5e7471d1284482b176b22af8a15fbfdd30c9"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "66839739497596197557",
+          "independent_Q80": "66856855724711797016",
+          "correlated_improvements": 391,
+          "literal_stream_sha256": "ec79f1ac6ded73f61f2914a7cb90f24037869ff183efe9f96c37f1e57667dc7b"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "1836927963972102630",
+          "independent_Q80": "1837804241281811751",
+          "correlated_improvements": 2400,
+          "literal_stream_sha256": "a425ebefbf410f6b8fb2413e880036e68b91b4215b62b170ee3038dcdbd01c8d"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 69920,
+          "independent_positive": 69920,
+          "literal_Q80": "58829190677050",
+          "independent_Q80": "58829190677050",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e532b0faee945e03340e775e2123c0be53bdea61564166b078ccfd7cf2febc6d"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "310564921995",
+          "independent_Q80": "310564921996",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "2924586ef0b408e7979ac14acc10bc6e90c774d0442f0b1f94c68c63555d5b15"
+        }
+      ]
+    },
+    {
+      "action": 21,
+      "parameters": [
+        "59/25",
+        "2209/500",
+        "18/5",
+        "2907/1000",
+        "2977/1250"
+      ],
+      "visited": 185978,
+      "accepted": 180813,
+      "independent_positive": 180820,
+      "literal_seed_gain": "3733208751026042779960687/241785163922925834941235200000",
+      "independent_seed_gain": "29169692644983012662441/1888946593147858085478400000",
+      "margin": "7998555184106890507/3777893186295716170956800000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 2024,
+          "accepted": 2024,
+          "independent_positive": 2024,
+          "literal_Q80": "242572863805751368",
+          "independent_Q80": "242572863805751385",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "3ddb368380e1bc5fb94daf5bdbb4324b746da43ed0dabe283156ba43dcf9b501"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "47100641945115836091",
+          "independent_Q80": "47105349018404296402",
+          "correlated_improvements": 203,
+          "literal_stream_sha256": "ffede91d1e6ca4e220d4d8d2ac9c39b6b2912bd8d70f8ead300ef11afb93fa5d"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "7845450309441180879",
+          "independent_Q80": "7848313140717175847",
+          "correlated_improvements": 2404,
+          "literal_stream_sha256": "d56a69770a4f6031148925eac7f5064fa8b7763417e5511b534d2eb48912cb91"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 71011,
+          "independent_positive": 71018,
+          "literal_Q80": "19109096425612885",
+          "independent_Q80": "19109629979335423",
+          "correlated_improvements": 182,
+          "literal_stream_sha256": "d6ce769e94afa11eccf832100a0f2fedc07c4a366601f4505bff88cd7b3986bd"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "1689856346104350",
+          "independent_Q80": "1689887057439535",
+          "correlated_improvements": 236,
+          "literal_stream_sha256": "54088f524e0ee6a9af9bf7d8af5b3e3e9086d4646c5642c706d600e491471759"
+        }
+      ]
+    },
+    {
+      "action": 22,
+      "parameters": [
+        "12/5",
+        "42999/10000",
+        "18/5",
+        "29131/10000",
+        "24077/10000"
+      ],
+      "visited": 183954,
+      "accepted": 180136,
+      "independent_positive": 180136,
+      "literal_seed_gain": "3009262273969237431242249/241785163922925834941235200000",
+      "independent_seed_gain": "601887008629175842711369/48357032784585166988247040000",
+      "margin": "34553835328356471369/48357032784585166988247040000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "41881035738832983988",
+          "independent_Q80": "41882958158819808938",
+          "correlated_improvements": 106,
+          "literal_stream_sha256": "efda93cd35c26a337283049633bbd2a038bcef8d0d57415fc4c1394937a570aa"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "2617032294818498305",
+          "independent_Q80": "2617664895902903363",
+          "correlated_improvements": 1848,
+          "literal_stream_sha256": "063b487f5a1ad77075469b69b99f37c85f272e8efc6aafef78e1a053db1ddfba"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 72358,
+          "independent_positive": 72358,
+          "literal_Q80": "4965428807957433",
+          "independent_Q80": "4965446503184329",
+          "correlated_improvements": 150,
+          "literal_stream_sha256": "dd98da77ff7ecda84f9f483c225354dfd203e882ec91e87ef278c14901d347e5"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "172352019293045",
+          "independent_Q80": "172352171509625",
+          "correlated_improvements": 81,
+          "literal_stream_sha256": "b39fbd40925cf523663773893211c08f70785c13a03cc5fe043c849234650735"
+        }
+      ]
+    },
+    {
+      "action": 23,
+      "parameters": [
+        "61/25",
+        "20797/5000",
+        "181/50",
+        "29193/10000",
+        "3053/1250"
+      ],
+      "visited": 183954,
+      "accepted": 182181,
+      "independent_positive": 182190,
+      "literal_seed_gain": "298762698766484584691561/30223145490365729367654400000",
+      "independent_seed_gain": "478025436410609239499797/48357032784585166988247040000",
+      "margin": "5118384233904019797/48357032784585166988247040000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "34613286715561528400",
+          "independent_Q80": "34613607657357680218",
+          "correlated_improvements": 24,
+          "literal_stream_sha256": "2939b66c05d3e7808a365b812e9e6eebd4e2ce04bc04e05c279fa0c5eb4e2467"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "732260712091171357",
+          "independent_Q80": "732318242442662146",
+          "correlated_improvements": 816,
+          "literal_stream_sha256": "99417ca3494016f34cc58f7d245d12eff846f8da2354e95cdd117537f06eb295"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 74403,
+          "independent_positive": 74412,
+          "literal_Q80": "1040444719079518",
+          "independent_Q80": "1040444911600474",
+          "correlated_improvements": 72,
+          "literal_stream_sha256": "488d3a428738b64718476125411a02f5bae9a9437d964e91e2b3a2fa880bf8f5"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "9831407878477",
+          "independent_Q80": "9831407878477",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "69788583d82ee11c2f1bfb7888fefe67c641b164a8f2813061fa59ec40398d6f"
+        }
+      ]
+    },
+    {
+      "action": 24,
+      "parameters": [
+        "61/25",
+        "8319/2000",
+        "18/5",
+        "7289/2500",
+        "24471/10000"
+      ],
+      "visited": 183954,
+      "accepted": 182362,
+      "independent_positive": 182370,
+      "literal_seed_gain": "463113868719253662093177/48357032784585166988247040000",
+      "independent_seed_gain": "2315595891547962751033783/241785163922925834941235200000",
+      "margin": "26547951694440633783/241785163922925834941235200000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "32183927416413475581",
+          "independent_Q80": "32184164406585879468",
+          "correlated_improvements": 19,
+          "literal_stream_sha256": "17c8210d51a532d5e8ed9fdbb6c4920646a7a93255ae8a2b43d740b74243a386"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "2050873345564885034",
+          "independent_Q80": "2051028961840198025",
+          "correlated_improvements": 728,
+          "literal_stream_sha256": "a73e1dfbc67ea594608ac481e6a113b2e8cc1d23b51feff50c2025e7fad5b04d"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 74584,
+          "independent_positive": 74592,
+          "literal_Q80": "9304989142498338",
+          "independent_Q80": "9304993524495598",
+          "correlated_improvements": 66,
+          "literal_stream_sha256": "ed44a93e5616c4a887bb15778bb8f64f01ce69c7fa9272c9e5215ecf193b8b12"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "253727668657462",
+          "independent_Q80": "253727668657466",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "91e5ddf3463fe9e66fed1ce6d0bee2353d58411671fd1f4b1f23c622b19f707a"
+        }
+      ]
+    },
+    {
+      "action": 25,
+      "parameters": [
+        "62/25",
+        "4079/1000",
+        "179/50",
+        "29231/10000",
+        "12433/5000"
+      ],
+      "visited": 183954,
+      "accepted": 183816,
+      "independent_positive": 183816,
+      "literal_seed_gain": "907978845258771390741981/120892581961462917470617600000",
+      "independent_seed_gain": "1815958111733109738202683/241785163922925834941235200000",
+      "margin": "421215566956802683/241785163922925834941235200000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "25192253645899493591",
+          "independent_Q80": "25192253645899493625",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "d0441742e5983d94418a7045ce2ed28903f69e33b0495d42b71073fa7a8d1216"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "1650106517379003826",
+          "independent_Q80": "1650112745184919113",
+          "correlated_improvements": 48,
+          "literal_stream_sha256": "e3414bba94b8471210406205ca311b26b74496cd37b17e7fb802566112dc1189"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 76038,
+          "independent_positive": 76038,
+          "literal_Q80": "13098808053015442",
+          "independent_Q80": "13098809495786978",
+          "correlated_improvements": 33,
+          "literal_stream_sha256": "5866333540d062753310cdc9a48f5529666bb497d962dcd5cbb26c948bef0466"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "272265710483939",
+          "independent_Q80": "272265710483941",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "fa3de95174e938c939ea2385fd542469860c40857faabf345b77a4ddcf861808"
+        }
+      ]
+    },
+    {
+      "action": 26,
+      "parameters": [
+        "5/2",
+        "203/50",
+        "7119/2000",
+        "5837/2000",
+        "25063/10000"
+      ],
+      "visited": 183954,
+      "accepted": 183954,
+      "independent_positive": 183954,
+      "literal_seed_gain": "726793447429197703277537/120892581961462917470617600000",
+      "independent_seed_gain": "1453586894858395409327453/241785163922925834941235200000",
+      "margin": "2927453/241785163922925834941235200000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "20136916420556702979",
+          "independent_Q80": "20136916420556703010",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "8ab8e4e56b03de9c3698093d2b1f1dd40bd804c5b25bc590903080d03ac01beb"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "1346536124343621911",
+          "independent_Q80": "1346536124343621914",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "4a3d504d8dbb508d98b31724501fcb02c3931162b7f3a225b370c0fb2da83641"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 76176,
+          "independent_positive": 76176,
+          "literal_Q80": "13012339719061416",
+          "independent_Q80": "13012339719061419",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "bf73c86ab27a7a3ed23bb99f0251839f7580d0834106f0b8ae144aee9474e929"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "257853936277140",
+          "independent_Q80": "257853936277144",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "c12f1680690d612c535a9688b637a5784560bd5325a17022063c9b8963780b39"
+        }
+      ]
+    },
+    {
+      "action": 27,
+      "parameters": [
+        "63/25",
+        "40587/10000",
+        "177/50",
+        "2921/1000",
+        "1263/500"
+      ],
+      "visited": 183954,
+      "accepted": 183954,
+      "independent_positive": 183954,
+      "literal_seed_gain": "1241377082498216782447121/241785163922925834941235200000",
+      "independent_seed_gain": "248275416499643356976281/48357032784585166988247040000",
+      "margin": "496281/48357032784585166988247040000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "17191372963943326029",
+          "independent_Q80": "17191372963943326053",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "ffa2967e373d85b5ef7aaecc3823e1bfa41cdd4281e26ff6637d471ebda8d8fe"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "1154044007802765483",
+          "independent_Q80": "1154044007802765487",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "826b70d28506466d7d48878415184ba1bd4039b5d1092756211b48ef9d33531f"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 76176,
+          "independent_positive": 76176,
+          "literal_Q80": "12753228555445993",
+          "independent_Q80": "12753228555445997",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "7ee5d399d672a9b59c0482c57002c7270f61dcbbb2f94024b585c607b1cd3b0e"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "236201718852954",
+          "independent_Q80": "236201718852958",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "642093e3ae27977169770a60b4ebfa715776022ff699521fe699175bdd0a7d62"
+        }
+      ]
+    },
+    {
+      "action": 28,
+      "parameters": [
+        "64/25",
+        "191/50",
+        "17699/5000",
+        "5873/2000",
+        "25619/10000"
+      ],
+      "visited": 183954,
+      "accepted": 183954,
+      "independent_positive": 183954,
+      "literal_seed_gain": "990111700169610103427923/241785163922925834941235200000",
+      "independent_seed_gain": "990111700169610105591731/241785163922925834941235200000",
+      "margin": "2191731/241785163922925834941235200000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "14314798492564731650",
+          "independent_Q80": "14314798492564731680",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "686c290bb9a1189124c7a1a3899d4c4fcfdd74bcb81ec61fbe3d464c2ce43bd4"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "326261396966284323",
+          "independent_Q80": "326261396966284323",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "934130e4fd7303adfde6ec2c998df311bd269feaa23179c5d09ce4dc1d04d791"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 76176,
+          "independent_positive": 76176,
+          "literal_Q80": "1438961187206784",
+          "independent_Q80": "1438961187206786",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "cd71e8a400bbfdcf726de687d1adcf17b70df3bed44621828e4d0eba47bcd996"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "8435245930860",
+          "independent_Q80": "8435245930860",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "41e78be8b2dae72901d260a3f1a334c6f1e018066fda25b71dceee294051fdb9"
+        }
+      ]
+    },
+    {
+      "action": 29,
+      "parameters": [
+        "64/25",
+        "20297/5000",
+        "34999/10000",
+        "14601/5000",
+        "12827/5000"
+      ],
+      "visited": 183954,
+      "accepted": 183954,
+      "independent_positive": 183954,
+      "literal_seed_gain": "51257641213935329374969/15111572745182864683827200000",
+      "independent_seed_gain": "410061129711482635878799/120892581961462917470617600000",
+      "margin": "978799/120892581961462917470617600000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "11343917636965200031",
+          "independent_Q80": "11343917636965200054",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "4bb8ec489ce35a0e4c2a19bc1144c7d59bfca357f4948d654e7c504331afc0ed"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "774011267565885433",
+          "independent_Q80": "774011267565885434",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "bde1177a467749dbdb5aafcd041df89c4857632e4b2edda455839a229e455929"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 76176,
+          "independent_positive": 76176,
+          "literal_Q80": "10461950299340038",
+          "independent_Q80": "10461950299340040",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "5b94a102343812cb7e3c169be5556c6afc8274c7daa316f5dd841136b3263a24"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "186311690304914",
+          "independent_Q80": "186311690304914",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "991e7534e99be94f6af44f40dc0ed32047afa6841d0837186d33dfac2b82489f"
+        }
+      ]
+    },
+    {
+      "action": 30,
+      "parameters": [
+        "13/5",
+        "81/20",
+        "17293/5000",
+        "5843/2000",
+        "1628/625"
+      ],
+      "visited": 183954,
+      "accepted": 183954,
+      "independent_positive": 183954,
+      "literal_seed_gain": "263349481239217305893429/120892581961462917470617600000",
+      "independent_seed_gain": "131674740619608653453857/60446290980731458735308800000",
+      "margin": "553857/60446290980731458735308800000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "7281518833216555833",
+          "independent_Q80": "7281518833216555859",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "cadde1f3926d86a4edff487a3be557572b1d8f6a0014041de28b4c65532998cb"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "499858922293101618",
+          "independent_Q80": "499858922293101619",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "917a9e43a1dd4a2e2f0b7642ec85aaa2ad2d5aca94f7b3828d8dd43279965380"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 76176,
+          "independent_positive": 76176,
+          "literal_Q80": "7702717099762290",
+          "independent_Q80": "7702717099762292",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "73902a5f7bdde933cdca2e9655ba5eb3ab5512d55e47fdf7add5824cee62b91c"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "135021237496241",
+          "independent_Q80": "135021237496242",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "852f0ee6571294171431d9225133c5c0459fc4b98e30d071cfd3797ae8e1a80d"
+        }
+      ]
+    },
+    {
+      "action": 31,
+      "parameters": [
+        "66/25",
+        "40501/10000",
+        "33999/10000",
+        "29213/10000",
+        "13221/5000"
+      ],
+      "visited": 183954,
+      "accepted": 183954,
+      "independent_positive": 183954,
+      "literal_seed_gain": "310629823317293712245131/241785163922925834941235200000",
+      "independent_seed_gain": "155314911658646857103041/120892581961462917470617600000",
+      "margin": "1003041/120892581961462917470617600000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "4292031897239290112",
+          "independent_Q80": "4292031897239290136",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "de2523b0fa67a08d897cf52cb97b693a510f5f4a739be3a1b93bf6c871c4206d"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "296651240532211627",
+          "independent_Q80": "296651240532211630",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "6fb927ba53c2579d5f9064a409ba31033cb816c428622f8ae1a29ee991122ea0"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 76176,
+          "independent_positive": 76176,
+          "literal_Q80": "5053929840307871",
+          "independent_Q80": "5053929840307872",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "ff1a3e5cbc87a332f8391bc14df4db3084e75a4285eb4366625a46a222407c14"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "87498224622639",
+          "independent_Q80": "87498224622640",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "41f6a67629b8a54a2ca8fff50ebf8b717f038e94a2dd4bfe65781b6bf9c40ace"
+        }
+      ]
+    },
+    {
+      "action": 32,
+      "parameters": [
+        "67/25",
+        "179/50",
+        "86/25",
+        "29529/10000",
+        "13407/5000"
+      ],
+      "visited": 183954,
+      "accepted": 183954,
+      "independent_positive": 183954,
+      "literal_seed_gain": "56179770350276837362067/48357032784585166988247040000",
+      "independent_seed_gain": "17556178234461511789753/15111572745182864683827200000",
+      "margin": "114753/15111572745182864683827200000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "4057367799978638174",
+          "independent_Q80": "4057367799978638201",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "7feebda4f454e3e756bf137c83086926b77680557c11f957c8f0b0de747be97b"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "96182769330765385",
+          "independent_Q80": "96182769330765385",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "df3c7354deaf352884a205c3a3a45916d8c892164d41a64bbf97d893d07e3302"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 76176,
+          "independent_positive": 76176,
+          "literal_Q80": "586790051013558",
+          "independent_Q80": "586790051013558",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "51c6440029ffb2adc237578592c7cd7cbd8aa5241da00ab7dd81a4a1c0bfa0ec"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "3514526865848",
+          "independent_Q80": "3514526865848",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "b76d22a10ad0e3b5ac8f88e65a35d019286cf2c86c7c69a659c84903bd00cd1b"
+        }
+      ]
+    },
+    {
+      "action": 33,
+      "parameters": [
+        "67/25",
+        "10127/2500",
+        "84/25",
+        "14649/5000",
+        "26837/10000"
+      ],
+      "visited": 183954,
+      "accepted": 183954,
+      "independent_positive": 183954,
+      "literal_seed_gain": "195018621808846854570153/241785163922925834941235200000",
+      "independent_seed_gain": "195018621808846856193009/241785163922925834941235200000",
+      "margin": "1793009/241785163922925834941235200000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "2694910197038782616",
+          "independent_Q80": "2694910197038782636",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "284b573598e93b335c564c856894c2a70f07a54f1b4aacba131383fd5a397120"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "185741726747638088",
+          "independent_Q80": "185741726747638090",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "5c1eea105a24d0693a459052d0765ea988fadcc5e376019611999585aed42be6"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 76176,
+          "independent_positive": 76176,
+          "literal_Q80": "3370893752021870",
+          "independent_Q80": "3370893752021870",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "a359c6cba47169271ff76603ed8e90edf528fa716d60d16db8ab24ad1638a1b7"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "57423353124213",
+          "independent_Q80": "57423353124215",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e701ebc4c63504bb7493cba957ff2ad1d9ba53bd174c28ceab5ed6daf1359939"
+        }
+      ]
+    },
+    {
+      "action": 34,
+      "parameters": [
+        "68/25",
+        "81/20",
+        "33/10",
+        "29343/10000",
+        "1702/625"
+      ],
+      "visited": 183954,
+      "accepted": 183954,
+      "independent_positive": 183954,
+      "literal_seed_gain": "52962078334022748475881/120892581961462917470617600000",
+      "independent_seed_gain": "13240519583505687271113/30223145490365729367654400000",
+      "margin": "171113/30223145490365729367654400000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "1462533062050335791",
+          "independent_Q80": "1462533062050335805",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "549ec929d3d3c17478b1e0fbdf5be31d8cb0f7718915c919a8cd122f3f1a85ef"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "101940157877816192",
+          "independent_Q80": "101940157877816196",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "de4244e4eeb4c9ebfe25afdab1fb124d1a2c94bf41f73434edbefc6691506d4c"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 76176,
+          "independent_positive": 76176,
+          "literal_Q80": "1978621648575036",
+          "independent_Q80": "1978621648575036",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "a49f871bf4f48a9b492fe543389610078569d9316c2646637286ace3146c05e6"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "33268644445979",
+          "independent_Q80": "33268644445979",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "9852cc749cf548cb96aaefd35f50f9204f5875f4da88782b8e0ce2aa88e5ea05"
+        }
+      ]
+    },
+    {
+      "action": 35,
+      "parameters": [
+        "69/25",
+        "81/20",
+        "163/50",
+        "29343/10000",
+        "13813/5000"
+      ],
+      "visited": 183954,
+      "accepted": 183954,
+      "independent_positive": 183954,
+      "literal_seed_gain": "1443968265285574064361/7555786372591432341913600000",
+      "independent_seed_gain": "46206984489138371344313/241785163922925834941235200000",
+      "margin": "1344313/241785163922925834941235200000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "637939877975895090",
+          "independent_Q80": "637939877975895104",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "50fefc95f6f4069a2201d9eaa1f93f6627a8ca71db48b87a3d05d2e6f127a492"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "44478932155701618",
+          "independent_Q80": "44478932155701620",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "040f43d70a15892adefa28a6963963517e997b6fa057722544acc30a0dbcea91"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 76176,
+          "independent_positive": 76176,
+          "literal_Q80": "907830254380185",
+          "independent_Q80": "907830254380185",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "daea5b53ad4a2b2b9df12e1938f13024a0e1ec7cd24f0f972e838bf91f9faba1"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "16569202132515",
+          "independent_Q80": "16569202132518",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "290bda90479207cab7a1f84222cb743cf321cf767d692a47e8773ac85bd51490"
+        }
+      ]
+    },
+    {
+      "action": 36,
+      "parameters": [
+        "14/5",
+        "81/20",
+        "161/50",
+        "5883/2000",
+        "28021/10000"
+      ],
+      "visited": 183954,
+      "accepted": 183954,
+      "independent_positive": 183954,
+      "literal_seed_gain": "10000928347734236396333/120892581961462917470617600000",
+      "independent_seed_gain": "1250116043466779625613/15111572745182864683827200000",
+      "margin": "88113/15111572745182864683827200000",
+      "terms": [
+        {
+          "term": 9,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 10,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 11,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 12,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 13,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 14,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 15,
+          "visited": 0,
+          "accepted": 0,
+          "independent_positive": 0,
+          "literal_Q80": "0",
+          "independent_Q80": "0",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "term": 16,
+          "visited": 10626,
+          "accepted": 10626,
+          "independent_positive": 10626,
+          "literal_Q80": "276176728277347504",
+          "independent_Q80": "276176728277347516",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "a404fd5c72b4a696a17c46616ea93e6a3c831306cd63747b3c9efbbe433457fc"
+        },
+        {
+          "term": 17,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "19212305485696494",
+          "independent_Q80": "19212305485696495",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "faf28650acb9849d3432e05364d261d313947e93699c995e24e96fe05100051b"
+        },
+        {
+          "term": 18,
+          "visited": 76176,
+          "accepted": 76176,
+          "independent_positive": 76176,
+          "literal_Q80": "405560006732986",
+          "independent_Q80": "405560006732989",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "7a5b922b7e3b61484cf5bc8c8becd71ca9e9568382f83c27c44e6ffae25e9520"
+        },
+        {
+          "term": 19,
+          "visited": 48576,
+          "accepted": 48576,
+          "independent_positive": 48576,
+          "literal_Q80": "7720601457030",
+          "independent_Q80": "7720601457032",
+          "correlated_improvements": 0,
+          "literal_stream_sha256": "57014cd49a85608779ab9866c188244a9ccaace3477461faf222cb3bf4f0aff9"
+        }
+      ]
+    }
+  ],
+  "visited": 6780312,
+  "literal_accepted": 6648710,
+  "independent_positive": 6649355,
+  "correlated_improvements": 67047,
+  "min_gain_margin": "1344313/241785163922925834941235200000"
+}
