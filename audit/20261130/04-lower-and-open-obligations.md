@@ -1,4 +1,4 @@
-# Chen 下界与待办审查登记（第 1–11 轮）
+# Chen 下界与待办审查登记（第 1–12 轮）
 
 基准：[argument.tex](../../paper/release-20261106/en/argument.tex) 410–1009 行及 [sieve-appendix.tex](../../paper/release-20261106/en/sieve-appendix.tex) Appendix G，[numerical-appendix.tex](../../paper/release-20261106/en/numerical-appendix.tex) Appendix I。此前数轮主要审查解析分布及上界；此处保留第一轮已验收的组合步骤和未解决下界义务。
 
@@ -26,8 +26,8 @@ sv:twenty-one-weight / sv:band-counts：二十一项双筛权重，四个 band �
 | C-007 | S1 | OPEN | coefficient-appendix: coef:prime-product-insertion | 用实际全策略/marked states 证明许可证覆盖，不能以抽象自由参数定理代替 |
 | U-008 | S1 | OPEN | numerical-appendix: G1,G2,G3,I3c | 1106 完整证书的全盒/全 key / floor 重算及同一树绑定 |
 | U-009 | S1 | OPEN | G4,G7–G22，Full87 | 632104 cubes、87 域、父策略、同域增量、不重计及严格 margins |
-| L-010 | S1 | PARTIAL REPLAY-PASS（作用数值链通过） | sv:finite-seed, num:table-seed, num:action-map | 第7轮430代整数更新、第10轮seed/70 W1/36 W2粗基底及全部feedback、第11轮全36 W2变量核6780312候选盒和6648710原正收益盒重生成精确通过，独立逐盒覆盖。T5实际U3/U4表插入和marked-family解析供应者仍待验 |
-| L-011 | S1 | PARTIAL REPLAY-PASS | num:pair-lower-integrals, num:lower-sum | 第9轮 L6 原始完整网格 literal replay 已通过；L1/L2/L5/U3/U4及其余实际普通或 switched 积分、C3/C4/C5、restore slabs、成本斜率、表变化仍待核验 |
+| L-010 | S1 / 数值链已验收 | REPLAY-PASS（T1–T5）；解析供应者 OPEN | sv:finite-seed, num:table-seed, num:action-map | 第7/10/11轮完整seed、106作用基底与反馈、6648710变量核原正收益盒、430代更新；第12轮两次210格U3/U4表插入精确复算、clamp2与望远镜账本通过。仍需实际marked-family/P3/P4解析供应者 |
+| L-011 | S1 | PARTIAL REPLAY-PASS | num:pair-lower-integrals, num:lower-sum | 第9轮L6完整网格literal replay、第12轮U3/U4原参考普通积分与表插入通过；L1/L2/L5、U7/U8/U9、未受影响U10/U11及priority子格、C3/C4/C5、restore slabs、其他实际策略与成本积分仍待核验 |
 | L-012 | S1 / 局部义务关闭 | PASS-LOCAL + REPLAY-PASS | paired rectangles 17572 | 第8轮真实父格及限制 majorant 通过；第9轮完整 L6 524288 格与 17572 literal discarded floors 精确重放、独立 gross/loss proxy 和预算通过，详见06/07；h248 与 marked-family 解析合法性仍归上游 L-010、P3/P4 |
 | N-013 | S1 | PARTIAL REPLAY-PASS | Appendix I verification-scope | 第7轮47个 finite-data 成员及2个入口通过；整包SHA256、其余5个入口与积分原始见证仍待验 |
 
@@ -55,6 +55,8 @@ M-003 的具体注意：若 T_B 是**同一个非负切换核** k_B 的整盒精
 第10轮新增：[08-seed-actions-round10.md](08-seed-actions-round10.md)。独立初始种子、70 W1作用完整数值输入、36 W2粗基底及全部反馈权重实跑通过；保留正切换变量核增益为待验证输入。解析闭包必须保持实际Q/alpha/ceiling；Buchstab普通基线为6。下一步直接验T4变量核实际见证，而非重复已通过的积分和430代整数递推。
 
 第11轮新增：[09-variable-kernel-round11.md](09-variable-kernel-round11.md)。T4全部变量核收益条件解除；原NPZ未在两公开包中央目录发现，N-015（复现缺口）已登记，本轮重新生成完全相同的计数、整数总和与独立逐盒合法下界补足数值端点；不称原NPZ字节核验。下一步T5两次U3/U4表插入的实际物理区间及clamp2，仍需兑现P3/P4解析供应者。
+
+第12轮新增：[10-table-insertions-round12.md](10-table-insertions-round12.md)。T5数值义务关闭：420格完整精确重放、正测度clamp2、共同首段乘数2、望远镜差与一次性插入通过；独立DDE多项式重算U3/U4原参考普通成本。T1–T5数值链通过，仍保留marked-family/P3/P4解析义务。下一轮优先L1/L2普通起点变更、removed H248与restoration_L2，再推进C3/C4/C5真实见证。
 
 ## 后续审查优先级
 
