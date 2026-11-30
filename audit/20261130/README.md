@@ -12,6 +12,8 @@
 | [02-coefficient-interface.md](02-coefficient-interface.md) | 第 4 轮：实际筛系数、三因子分解、M-004、Heath–Brown、粗糙 SW、长变量 |
 | [03-upper-density.md](03-upper-density.md) | 第 5–6 轮：K、G1–G22、I1/I3、G5/G6、G1 导数表、五层与八层账本 |
 | [04-lower-and-open-obligations.md](04-lower-and-open-obligations.md) | Chen 权重、配对删除、双筛递推、问题登记与形式化卡点检索 |
+| [05-actual-certificate-round7.md](05-actual-certificate-round7.md) | 第 7 轮：真实 1106 finite-data、独立 430 代递推、I3c/G1–G3 绑定、正式验证器 |
+| [replay_round7.py](replay_round7.py) | 使用正式数值补充包独立重放整数递推、47 项文件哈希与账本对应 |
 | [replay_round5.py](replay_round5.py) | 独立有理数复算 G5/G6、D(10)、尾项、上界账本 |
 | [replay_round6.py](replay_round6.py) | 独立有理数复算 G1 导数表、I1 和网格计数 |
 
@@ -33,8 +35,10 @@
 | 移动余数卷积命题 | 核心推导已审查；局部补证明；最终完整解析验收仍需逐式复核 |
 | 实际筛系数通用编译 | 核心分解和长变量机制已审查；实际全策略覆盖 OPEN |
 | K 上界 | I1、G5、G6、尾项、标量账本重算通过；G1 导数表通过；大型积分及全部策略 OPEN |
-| c 下界 | 组合权重与局部代数通过；全递推、配对证书及数值接口 OPEN |
+| c 下界 | 组合权重局部通过；实际 430 代整数重放、17,572 配对矩形的几何质量与损失代理实跑通过；作用积分与父策略接口 OPEN |
 | 主定理 | 未最终验收，不宣称无条件证明已经得到认证 |
+
+第七轮：从 Zenodo 分段提取全部 47 个 finite-data 文件，正式 reproduce-data/verify-finite-data 两个入口均实际通过；独立重放最终 400 项完全相等。I3c、G1–G3 已绑定真实证书记录，未重算大型积分。原始 ZIP 整包 SHA256 尚未比较。详见 05。
 
 ## 运行方式
 
@@ -42,6 +46,7 @@
 
     python audit/20261130/replay_round5.py
     python audit/20261130/replay_round6.py
+    python audit/20261130/replay_round7.py /path/to/numerical-supplement
 
 只依赖 Python 标准库；脚本不下载补充包，不修改输入。需要补充包时从正式发布说明取得并核对 SHA256SUMS.txt，然后依据 Appendix I 的证书字段追溯到具体见证。第六轮没有运行冻结版七条完整验证命令。
 
